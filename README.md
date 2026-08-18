@@ -1,6 +1,7 @@
 # NEW
 project
 
+add
 module load gromacs/2024.2
 
 # add higrogen add if not add by and save at (unk)
